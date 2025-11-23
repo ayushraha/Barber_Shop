@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Trim & Trend - Barber Management",
+  "description": "A comprehensive barber shop management system allowing admins to manage availability and customers to book specific time slots, featuring an AI-powered style consultant.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
